@@ -55,9 +55,9 @@
           <div class="app-icon" aria-hidden="true">أب</div>
           <div><h2>تطبيق الأب</h2><span class="en">MOREX Father</span></div>
         </div>
-        <div class="meta"><span class="version" id="father-version">الإصدار 1.0.7</span><span class="stable" id="father-updated"></span></div>
+        <div class="meta"><span class="version" id="father-version">الإصدار 1.3.31</span><span class="stable" id="father-updated"></span></div>
         <p class="desc">لإدارة الأجهزة المرتبطة، ومراجعة الاستخدام، وإعدادات العائلة من لوحة الوالد.</p>
-        <a class="download" id="father-download" href="https://github.com/morex-admin-2027/morex-downloads/releases/download/father-v1.0.7/MOREX-Father-1.0.7.apk" target="_blank" rel="noopener noreferrer">⬇ تحميل تطبيق الأب</a>
+        <a class="download" id="father-download" href="https://github.com/zsa0852zsa-ship-it/morex-downloads/releases/download/father-v1.3.31/MOREX-Father-1.3.31.apk" target="_blank" rel="noopener noreferrer">⬇ تحميل تطبيق الأب</a>
       </article>
 
       <article class="card child">
@@ -65,9 +65,9 @@
           <div class="app-icon" aria-hidden="true">طفل</div>
           <div><h2>تطبيق الطفل</h2><span class="en">MOREX Child</span></div>
         </div>
-        <div class="meta"><span class="version" id="child-version">الإصدار 1.0.7</span><span class="stable" id="child-updated"></span></div>
+        <div class="meta"><span class="version" id="child-version">الإصدار 1.3.31</span><span class="stable" id="child-updated"></span></div>
         <p class="desc">التطبيق المرافق على جهاز الطفل، مع إشعار واضح عند تفعيل الميزات المصرح بها.</p>
-        <a class="download" id="child-download" href="https://github.com/morex-admin-2027/morex-downloads/releases/download/child-v1.0.7/MOREX-Child-1.0.7.apk" target="_blank" rel="noopener noreferrer">⬇ تحميل تطبيق الطفل</a>
+        <a class="download" id="child-download" href="https://github.com/zsa0852zsa-ship-it/morex-downloads/releases/download/child-v1.3.8/MOREX-Child-1.3.8.apk" target="_blank" rel="noopener noreferrer">⬇ تحميل تطبيق الطفل</a>
       </article>
     </section>
 
@@ -77,22 +77,22 @@
     <footer>
       <div>MOREX · صفحة التنزيل الرسمية</div>
       <div>يتم جلب الإصدارات من ملف التحديث المنشور في المستودع العام.</div>
-      <div><a href="https://github.com/morex-admin-2027/morex-downloads">مستودع التنزيلات</a> · <a href="https://raw.githubusercontent.com/morex-admin-2027/morex-downloads/main/update.json">ملف التحديثات</a></div>
+      <div><a href="https://github.com/zsa0852zsa-ship-it/morex-downloads">مستودع التنزيلات</a> · <a href="https://raw.githubusercontent.com/zsa0852zsa-ship-it/morex-downloads/main/update.json">ملف التحديثات</a></div>
     </footer>
   </main>
 
   <script>
     (() => {
       // المصدر المطلق يتجنب اختلاف المسارات عند النشر تحت GitHub Pages.
-      const MANIFEST_URL = "https://raw.githubusercontent.com/morex-admin-2027/morex-downloads/main/update.json";
+      const MANIFEST_URL = "https://raw.githubusercontent.com/zsa0852zsa-ship-it/morex-downloads/main/update.json";
       const FALLBACK = {
         father: {
-          version: "1.0.7",
-          apk_url: "https://github.com/morex-admin-2027/morex-downloads/releases/download/father-v1.0.7/MOREX-Father-1.0.7.apk"
+          version: "1.3.31",
+          apk_url: "https://github.com/zsa0852zsa-ship-it/morex-downloads/releases/download/father-v1.3.31/MOREX-Father-1.3.31.apk"
         },
         child: {
-          version: "1.0.7",
-          apk_url: "https://github.com/morex-admin-2027/morex-downloads/releases/download/child-v1.0.7/MOREX-Child-1.0.7.apk"
+          version: "1.3.8",
+          apk_url: "https://github.com/zsa0852zsa-ship-it/morex-downloads/releases/download/child-v1.3.8/MOREX-Child-1.3.8.apk"
         }
       };
 
@@ -102,7 +102,7 @@
           const u = new URL(value);
           return u.protocol === "https:" &&
             u.hostname === "github.com" &&
-            u.pathname.startsWith("/morex-admin-2027/morex-downloads/releases/download/");
+            u.pathname.startsWith("/zsa0852zsa-ship-it/morex-downloads/releases/download/");
         } catch (_) { return false; }
       };
 
